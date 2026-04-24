@@ -1,0 +1,15 @@
+C:\xampp\php\php.exe -S localhost:8000
+
+
+The system balances multiple conflicting requirements including real-time data consistency, system scalability, security protocols, and performance optimization, while managing complex relationships between patients, doctors, appointments, and billing data to support simultaneous user operations without data conflicts or integrity issues.
+
+
+
+The system balances multiple conflicting requirements including real-time data consistency, system scalability, security protocols, and performance optimization, while managing complex relationships between patients, doctors, appointments, and billing data to support simultaneous user operations without data conflicts or integrity issues.
+
+Key issues identified and Requirements documentation includes patient management, appointment scheduling, prescriptions, and billing operations, with technical specifications covering ER diagrams, table relationships, SQL queries, and database triggers. include handling concurrent appointment bookings without conflicts, managing large medical history records efficiently, ensuring data accuracy during patient-doctor-appointment relationships, and resolving performance bottlenecks through strategic indexing on frequently queried fields like patient email, appointment date, and billing status.
+
+Requirements documentation includes patient management, appointment scheduling, prescriptions, and billing operations, with technical specifications covering ER diagrams, table relationships, SQL queries, and database triggers.
+
+Our presentations include system architecture diagrams, query execution plans, trigger workflows, and performance metrics of the Hospital Management System, effectively communicating how relational design ensures data integrity and how advanced SQL features improve operational efficiency.
+
